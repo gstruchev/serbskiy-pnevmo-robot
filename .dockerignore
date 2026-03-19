@@ -1,0 +1,14 @@
+venv/
+data/
+.env
+.git/
+.github/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+scripts/
+logrotate/
+README.md
+.dockerignore
+.gitignore

@@ -1,0 +1,9 @@
+/opt/translator-bot/data/logs/bot.log {
+    weekly
+    rotate 4
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

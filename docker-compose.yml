@@ -1,0 +1,9 @@
+services:
+  translator-bot:
+    build: .
+    image: ${DOCKERHUB_USERNAME:-local}/translator-bot:latest
+    container_name: translator-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
